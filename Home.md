@@ -1,3 +1,3 @@
 Welcome to the HPF wiki!
 
-Environment Setup
+[Environment Setup](https://github.com/mbowen000/HPF/wiki/Environment-Setup)
